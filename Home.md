@@ -1,7 +1,7 @@
 Shell Craft is a project that generates shell commands using OpenAI models. The project provides both a Command Line Interface (CLI) and a Python API. The CLI usage follows the format:
 
 ```bash
-$ shell-craft <prompt type> "<human request>"
+$ shell-craft --prompt <prompt> "<request>"
 ```
 
 The project supports many prompt types, including Bash, Powershell, and Feature Request. Additionally, the project requires an OpenAI API key to generate the shell commands. The user can pass the API key via command line argument, environment variable, or config file.
