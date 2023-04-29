@@ -1,4 +1,4 @@
-Shell Craft is a project that allows you to generate shell scripts that can be used to execute various operations. In this guide, we will be discussing how to use Docker with Shell Craft. Docker is a containerization platform that allows you to create, deploy and run applications in a containerized environment.
+Shell Craft is a project that allows you to generate shell scripts that can be used to execute various operation; among other various OpenAI prompt crafting. In this guide, we will be discussing how to use Docker with Shell Craft. Docker is a containerization platform that allows you to create, deploy and run applications in a containerized environment.
 
 # Prerequisites
 
