@@ -74,6 +74,69 @@ int main() {
 
 This command tells Shell Craft to use the C language prompt option and generates code that generates a random number between 1 and 100. When executed, the script returns a random number.
 
+## C#
+
+```
+shell-craft --prompt c_sharp A list of all prime numbers between x, and y.
+List<int> GetPrimesInRange(int x, int y)
+{
+    List<int> primes = new List<int>();
+
+    for (int i = x; i <= y; i++)
+    {
+        bool isPrime = true;
+        for (int j = 2; j <= Math.Sqrt(i); j++)
+        {
+            if (i % j == 0)
+            {
+                isPrime = false;
+                break;
+            }
+        }
+
+        if (isPrime && i > 1)
+        {
+            primes.Add(i);
+        }
+    }
+
+    return primes;
+}
+```
+
+The generated code is a C# function called GetPrimesInRange that takes two integers x and y as input and returns a list of all prime numbers between x and y.
+
+The implementation of GetPrimesInRange uses a nested loop to check if each number in the range is prime. The outer loop iterates over all integers between x and y, while the inner loop checks if each number is divisible by any number between 2 and the square root of the number being checked. If the number is not divisible by any of these numbers and is greater than 1, it is considered prime and added to the list of primes.
+
+To summarize, the generated C# code takes two integers as input and returns a list of all prime numbers between those integers. The implementation checks each number in the input range to determine if it is prime using a nested loop.
+
+## JavaScript
+
+```
+shell-craft --prompt javascript A state machine of a traffic light.
+let currentState = "green";
+
+function changeState() {
+  if (currentState === "green") {
+    currentState = "yellow";
+  } else if (currentState === "yellow") {
+    currentState = "red";
+  } else {
+    currentState = "green";
+  }
+}
+
+setInterval(changeState, 3000);
+```
+
+The generated code is a JavaScript implementation of a state machine for a traffic light.
+
+The implementation uses a variable called currentState to keep track of the current state of the traffic light. The initial state is set to "green". The changeState() function is defined to update the currentState variable based on the current state. If the current state is "green", the next state is "yellow". If the current state is "yellow", the next state is "red". If the current state is "red", the next state is "green". This logic creates a loop that simulates the changing of the traffic light states.
+
+The implementation uses the setInterval() method to repeatedly call the changeState() function every 3000 milliseconds (3 seconds). This causes the traffic light to change states every 3 seconds, as if it were a real traffic light.
+
+
+
 # Conclusion
 
 In this guide, we have learned how to use Shell Craft with different prompt options. We have discussed the different categories of prompt options, including Language and Template, and how to use the **\`--prompt\`**  option to specify the desired option. By using Shell Craft with different prompt options, we can easily generate shell scripts that meet our specific needs.
