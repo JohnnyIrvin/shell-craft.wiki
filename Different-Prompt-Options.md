@@ -135,6 +135,52 @@ The implementation uses a variable called currentState to keep track of the curr
 
 The implementation uses the setInterval() method to repeatedly call the changeState() function every 3000 milliseconds (3 seconds). This causes the traffic light to change states every 3 seconds, as if it were a real traffic light.
 
+## Java
+
+```
+shell-craft --prompt java Repository for blog posts. Class for blog and posts.
+public class Blog {
+ 
+   List<Post> posts;
+ 
+   public void addPost(Post post) {
+      posts.add(post);
+   }
+ 
+   public List<Post> getPosts() {
+      return posts;
+   }
+}
+ 
+public class Post {
+ 
+   String title;
+   String content;
+ 
+   public Post(String title, String content) {
+      this.title = title;
+      this.content = content;
+   }
+ 
+   public String getTitle() {
+      return title;
+   }
+ 
+   public String getContent() {
+      return content;
+   }
+}
+```
+
+The generated code is a Java implementation of a simple blog and post repository.
+
+The implementation defines two classes: Blog and Post. The Blog class contains a list of Post objects and two methods: addPost() and getPosts(). The addPost() method takes a Post object as input and adds it to the list of posts. The getPosts() method returns the list of posts.
+
+The Post class represents a single blog post and contains two fields: title and content. The Post class also has a constructor that takes a title and content as input and initializes the corresponding fields. The Post class also provides getters for the title and content fields.
+
+Together, these classes provide a basic repository for storing and retrieving blog posts. The Blog class manages a list of Post objects and provides methods for adding and retrieving posts, while the Post class represents a single blog post with a title and content.
+
+To summarize, the generated Java code provides a simple implementation of a blog and post repository. The Blog class manages a list of Post objects and provides methods for adding and retrieving posts, while the Post class represents a single blog post with a title and content.
 
 
 # Conclusion
