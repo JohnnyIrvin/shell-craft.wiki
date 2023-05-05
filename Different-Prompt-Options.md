@@ -2,7 +2,20 @@ Shell Craft is a powerful tool for generating shell scripts. It supports many di
 
 # Prompt Options
 
-Shell Craft supports many different prompt options. These options are organized into categories, which are listed below:
+Shell Craft supports many different `--prompt` options. We have organized them into categories here only to aid in reference usage.
+
+| Category      | Name                                                                  | Argument Value    |
+|---------------|-----------------------------------------------------------------------|-------------------|
+| Language      | [Bash](https://www.gnu.org/software/bash/)                            | `bash`            |
+| Language      | [PowerShell](https://learn.microsoft.com/en-us/powershell/)           | `powershell`      |
+| Language      | [Python](https://www.python.org/)                                     | `python`          |
+| Language      | [C](https://en.wikipedia.org/wiki/C_(programming_language))           | `c`               |
+| Language      | [C#](https://learn.microsoft.com/en-us/dotnet/csharp/)                | `c_sharp`         |
+| Language      | [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) | `javascript`      |
+| Language      | [Java](https://dev.java/)                                             | `java`            |
+| Language      | [Go](https://go.dev/)                                                 | `go`              |
+| Template      | Bug Report                                                            | `bug_report`      |
+| Template      | Feature Request                                                       | `feature_request` |
 
 * Language: This category includes different programming languages, such as Bash, PowerShell, Python, C, C#, JavaScript, Java, and Go.
 * Template: This category includes different templates, such as Bug Report and Feature Request.
