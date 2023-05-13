@@ -9,6 +9,6 @@ OpenAI offers several language models under its chat completion category. These 
 5. gpt-3.5-turbo: A version of the GPT-3 language model that has been optimized for speed and can generate high-quality text more quickly.
 6. gpt-3.5-turbo-0301: This is a version of the GPT-3.5-turbo model that was last updated on March 1st, 2023.
 
-By default, if the --model option is not specified when using OpenAI's language models, it will use gpt-3.5-turbo. However, users can specify which model they want to use by including the --model option in their command.
+By default, if the `--model` option is not specified when using OpenAI's language models, it will use gpt-3.5-turbo. However, users can specify which model they want to use by including the `--model` option in their command.
 
 OpenAI's language models have a wide range of applications in industries such as education, journalism, and customer service. These models can help automate repetitive tasks, generate new content, and improve efficiency in many workflows. With the continued development of these models, the possibilities for their use will continue to expand.
