@@ -234,6 +234,25 @@ The body of the issue contains the following sections:
 
 Overall, the "feature_request" command in Shell Craft allows users to quickly and easily create formatted feature request issues in GitHub. This can be a useful tool for developers who want to efficiently communicate their ideas and suggestions for improving their projects.
 
+# Programming Language Specific
+
+Programming language prompts have additional sub commands to allow for refactoring, documenting, and testing of existing code.
+
+## Refactoring existing code
+```bash
+cat my_code.py | python -m shell_craft --prompt python --refactor
+```
+
+## Documenting existing code
+```bash
+cat my_code.py | python -m shell_craft --prompt python --document
+```
+
+## Generating tests
+```bash
+cat my_code.py | python -m shell_craft --prompt python --test
+```
+
 # Conclusion
 
 In this guide, we have learned how to use Shell Craft with different prompt options. We have discussed the different categories of prompt options, including Language and Template, and how to use the **\`--prompt\`**  option to specify the desired option. By using Shell Craft with different prompt options, we can easily generate shell scripts that meet our specific needs.
