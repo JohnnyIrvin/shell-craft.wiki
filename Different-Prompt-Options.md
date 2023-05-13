@@ -195,6 +195,44 @@ Together, these classes provide a basic repository for storing and retrieving bl
 
 To summarize, the generated Java code provides a simple implementation of a blog and post repository. The Blog class manages a list of Post objects and provides methods for adding and retrieving posts, while the Post class represents a single blog post with a title and content.
 
+## Feature Request
+
+Executing:
+```sh
+shell_craft --prompt feature_request "add an icon that shows the total test coverage"
+```
+
+Returns Markdown:
+```markdown
+---
+
+name: Add Total Test Coverage Icon
+about: Add an icon that shows the total test coverage
+labels: Enhancement
+
+---
+
+**Is your feature request related to a problem? Please describe.**
+There is currently no easy way to visualize the total test coverage for a project.
+
+**Describe the solution you'd like**
+I would like to have an icon on the project dashboard that, when clicked, displays the total test coverage for the project. This will allow developers to easily monitor and improve the overall test coverage for the project.
+
+**Describe alternatives you've considered**
+As an alternative, I have considered adding the total test coverage to the project README file. However, this solution would not be as easily accessible as an icon on the project dashboard.
+```
+
+The generated issue starts with a YAML front matter block, which is a metadata section in markdown files. In this block, the name of the issue is set to "Add Total Test Coverage Icon", the about section describes the feature request as "Add an icon that shows the total test coverage", and the label for the issue is set to "Enhancement".
+
+The body of the issue contains the following sections:
+
+* **Is your feature request related to a problem? Please describe. **This section prompts the user to describe the problem that the feature request aims to solve. In this case, the problem is that there is currently no easy way to visualize the total test coverage for a project.
+
+* **Describe the solution you'd like** This section prompts the user to describe the proposed solution to the problem. In this case, the proposed solution is to add an icon on the project dashboard that, when clicked, displays the total test coverage for the project. This will allow developers to easily monitor and improve the overall test coverage for the project.
+
+* **Describe alternatives you've considered** This section prompts the user to describe any alternative solutions they have considered. In this case, the alternative considered is to add the total test coverage to the project README file. However, this solution would not be as easily accessible as an icon on the project dashboard.
+
+Overall, the "feature_request" command in Shell Craft allows users to quickly and easily create formatted feature request issues in GitHub. This can be a useful tool for developers who want to efficiently communicate their ideas and suggestions for improving their projects.
 
 # Conclusion
 
