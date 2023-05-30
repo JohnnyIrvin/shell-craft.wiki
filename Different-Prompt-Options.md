@@ -20,11 +20,11 @@ Shell Craft supports many different `--prompt` options. We have organized them i
 * Language: This category includes different programming languages, such as Bash, PowerShell, Python, C, C#, JavaScript, Java, and Go.
 * Template: This category includes different templates, such as Bug Report and Feature Request.
 
-When **\`--prompt\`** is not specified, Shell Craft will use bash unless PowerShell is used to call Shell Craft, in which case it will use powershell.
+When `--prompt` is not specified, Shell Craft will use bash unless PowerShell is used to call Shell Craft, in which case it will use powershell.
 
 # Using Shell Craft with Different Prompt Options
 
-To use Shell Craft with a different prompt option, you need to specify the **\`--prompt\`** option followed by the name of the option. For example, to use the Bash language prompt option, you would use the following command:
+To use Shell Craft with a different prompt option, you need to specify the `--prompt` option followed by the name of the option. For example, to use the Bash language prompt option, you would use the following command:
 
 ```bash
 shell-craft --prompt bash "find all swp files and delete them if theyre not in use"
