@@ -1,4 +1,4 @@
-Shell Craft is a project that allows you to generate shell scripts that can be used to execute various operation; among other various OpenAI prompt crafting. In this guide, we will be discussing how to use Docker with Shell Craft. Docker is a containerization platform that allows you to create, deploy and run applications in a containerized environment.
+Shell Craft is a project that allows you to generate shell scripts that can be used to execute various operations, among other various OpenAI prompt crafting. In this guide, we will be discussing how to use Docker with Shell Craft. Docker is a containerization platform that allows you to create, deploy and run applications in a containerized environment.
 
 # Prerequisites
 
@@ -11,19 +11,21 @@ Before we begin, ensure that you have the following:
 
 To use Shell Craft with Docker, we need to build a Docker image. To do this, we will be using the following command:
 
+```
 docker build . --tag shell_craft --target shell_craft
+```
 
 Let's break down this command:
 
-* **\`docker build .\`**: This command tells Docker to build an image from the Dockerfile in the current directory.
-* **\`--tag shell_craft\`**: This option specifies the name of the Docker image that we want to build.
-* **\`--target shell_craft\`**: This option specifies the build stage that we want to build. In this case, we are building the shell_craft stage.
+* `docker build .`: This command tells Docker to build an image from the Dockerfile in the current directory.
+* `--tag shell_craft`: This option specifies the name of the Docker image that we want to build.
+* `--target shell_craft`: This option specifies the build stage that we want to build. In this case, we are building the shell_craft stage.
 
 # How and Why it Works
 
-When you run the docker **\`build command\`**, Docker reads the instructions in the Dockerfile and creates a Docker image based on those instructions. The Dockerfile specifies that we want to use an image that contains the necessary dependencies for Shell Craft. It also specifies the build stage that we want to use (**\`shell_craft\`**).
+When you run the docker **\`build command\`**, Docker reads the instructions in the Dockerfile and creates a Docker image based on those instructions. The Dockerfile specifies that we want to use an image that contains the necessary dependencies for Shell Craft. It also specifies the build stage that we want to use (`shell_craft`).
 
-When you run the docker **\`run command\`**, Docker starts a new container based on the **\`shell_craft\`** image. It also passes the **\`--help\`** option to the container, which tells Shell Craft to display the help message.
+When you run the docker `run command`, Docker starts a new container based on the `shell_craft` image. It also passes the `--help` option to the container, which tells Shell Craft to display the help message.
 
 Using Docker with Shell Craft allows us to create a consistent environment for our application. It also allows us to easily deploy our application to different environments without worrying about dependencies or configuration issues.
 
